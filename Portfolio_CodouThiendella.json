@@ -1,0 +1,103 @@
+{
+    "title": "PORTFOLIO",
+    "author": "Codou Thiendella Fall",
+    "years": "2024-2025",
+    "intro_quote": "Le talent ne se mesure pas en un regard, mais à travers les fragments de passion que l'on partage. Voici les miens.",
+    "passion_word": {
+        "word": "passion",
+        "pronunciation": "['paf(o)n]",
+        "definition": "an intense desire or enthusiasm for something"
+    },
+    "who_is_she": "Enfant déjà, bercée par les vinyles de son père mélomane et les films d’auteur qu’il adorait partager, Codou a grandi dans un monde d’images, de sons et de récits. L’art n’a jamais été une option pour elle : c’était son langage. Curieuse de tout, la lecture, le sport automobile, les voitures et les jeux vidéo, elle nourrit sa créativité d’univers très variés. Mais c’est dans le graphisme qu’elle trouve sa voix, sa zone d’expression la plus libre. On lui dit souvent qu’elle est créative. Elle, parfois, trouve ça étrange : elle se dit que c’est une façon naturelle de penser, que tout le monde devrait voir les choses ainsi. Mais c’est justement cette façon unique de ressentir le monde qui fait sa force. Codou n’appartient à aucun cadre fixe. Elle s’adapte, elle observe, elle écoute. Empathique, elle comprend les émotions autour d’elle, ce qui rend ses créations profondes et pleines de sens. Elle ne rêve pas petit. Elle aime ce qui dépasse, ce qui élève, ce qui éblouit. Penser grand n’est pas une ambition : c’est une manière d’être.",
+    "tools_used_regularly": [
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Figma",
+        "Adobe InDesign",
+        "Adobe After Effects",
+        "Blender",
+        "Wordpress",
+        "Unity"
+    ],
+    "projects": [
+        {
+            "number": 1,
+            "name": "Made with Mbëggeel",
+            "tools": [
+                "Figma"
+            ],
+            "overview": "Direction artistique et identité visuelle pour une pâtisserie sénégalaise à l’univers chaleureux, artisanal et profondément fait main. Le nom Mbëggeel, un mot wolof qui signifie amour, se traduit littéralement par “fait avec amour” et devient le fil conducteur de toute la marque.",
+            "details": {
+                "logo_primaire": "J’ai construit l’identité à partir des pirogues de pêche de Dakar : leurs motifs sont à la fois une métaphore des pêcheurs qui se lèvent à l’aube pour nourrir la communauté, et un clin d’œil poétique à l’esthétique typiquement sénégalaise que la fondatrice porte en elle, avec nostalgie et fierté.",
+                "declinaison": "Pour prolonger cette idée de lien, j’ai aussi imaginé des cartes de remerciement sous forme de cartes postales, comme celles qu’on envoie à sa famille ou à ses amis pour dire “je pense à toi” tout en partageant un bout de son environnement, presque comme si chaque douceur disait “je te l’envoie de mon pays, et je te l’ai fait avec amour”."
+            }
+        },
+        {
+            "number": 2,
+            "name": "Wirgo Games",
+            "tools": [
+                "Adobe Illustrator"
+            ],
+            "overview": "Identité visuelle et direction artistique pour une arcade pensée pour les enfants et les ados. L’objectif était de créer une identité visuelle qui accroche immédiatement, avec une typographie expressive, des couleurs pop et un effet “stickers” qui rappelle les autocollants qu’on colle partout, les carnets, les consoles… tout ce qui peut parler aux cibles.",
+            "details": {
+                "logo_primaire": null,
+                "declinaisons": [
+                    "Déclinaison n˚1",
+                    "Déclinaison n˚2"
+                ],
+                "mascottes": "J’ai développé deux mascottes pour incarner les publics cibles : un personnage bleu, ado, fun et un peu frimeur “parce qu’il est grand”, et une petite gribouille, enfantine, malicieuse et espiègle. Ensemble, ils donnent du rythme à l’univers et rendent la marque vivante."
+            }
+        },
+        {
+            "number": 3,
+            "name": "Caressence",
+            "tools": [
+                "Adobe Illustrator"
+            ],
+            "overview": "Une identité visuelle pour une marque de cosmétique inspirée par la nature, les plantes et les fleurs.",
+            "details": {
+                "logo_primaire": null,
+                "description": "J’ai voulu créer un univers intemporel, doux et haut de gamme, avec un minimalisme élégant qui traverse le temps sans devenir “tendance” ou criard. Le symbole floral vient évoquer l’origine naturelle des produits, tandis que le choix d’une typographie à empattements apporte une touche d’élégance plus poétique, presque littéraire. L’ensemble construit une image de marque raffinée, sereine et premium, pensée pour s’appliquer facilement sur des packagings et des supports de communication tout en gardant une signature délicate."
+            }
+        },
+        {
+            "number": 4,
+            "name": "Alice dans le terrier",
+            "tools": [
+                "Adobe Illustrator"
+            ],
+            "overview": null,
+            "details": {
+                "description": "Ici, je me suis amusée à recréer la sensation de chute d’Alice dans un monde inversé, comme une plongée dans un décor qui se déplie. Le point de départ, ce sont les tunnel books : ce jeu de plans superposés qui donne l’impression d’avancer à l’intérieur d’une image. J’ai donc construit l’illustration en couches pour fabriquer la profondeur et le mouvement, avec des couleurs volontairement plus sombres dans la “grotte” afin de renforcer l’effet de vertige et de distance. C’est un projet d’exploration, à la fois narratif et graphique, où la composition et la superposition racontent autant que le sujet."
+            }
+        },
+        {
+            "number": 5,
+            "name": "Socium - Billboard",
+            "tools": [
+                "Figma"
+            ],
+            "overview": "Création d’un billboard pour la campagne de lancement du nouvel outil SIRH de Socium, une entreprise tech sénégalaise. Le visuel est construit autour de formes glossy en arrière-plan, teintées de reflets boréaux, pour évoquer un univers digital lumineux, innovant et en mouvement, tout en conservant une lecture immédiate du message à grande échelle. La composition et la hiérarchie typographique ont été pensées pour capter l’attention rapidement, sans surcharger l’espace."
+        }
+    ],
+    "other_creations": [
+        {
+            "title": "Patterns, Logo et Mascotte - Aja Tiny Locs",
+            "tool": "Illustrator"
+        },
+        {
+            "title": "Patterns - Jinane Couture",
+            "tool": "Illustrator"
+        },
+        {
+            "title": "Logo - Hair studio",
+            "tool": "Photoshop"
+        }
+    ],
+    "creative_sketches": {
+        "tools": [
+            "Procreate"
+        ],
+        "description": "En parallèle de mes projets graphiques, je dessine régulièrement des croquis. C’est un atout qui m’aide énormément dans mon processus créatif : je pense d’abord en images. Le dessin me permet de matérialiser rapidement une idée, de clarifier un volume, une coupe, une matière, avant même qu’elle n’existe réellement. J’arrive à me faire comprendre visuellement, parfois plus efficacement qu’avec des mots. Cette capacité à traduire une intuition en forme concrète est devenue une vraie force dans ma manière de concevoir. Ici, j’ai d’abord posé l’idée en croquis, puis voilà le résultat une fois la pièce réalisée."
+    }
+}
